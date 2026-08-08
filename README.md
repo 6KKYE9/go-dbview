@@ -1,5 +1,7 @@
 # go-dbview
 
+网络相关的零碎活儿，一个二进制全包了。
+
 SQLite 浏览器，纯 Go（用 `modernc.org/sqlite`，不需要 cgo，Windows 上开箱即用）。
 
 ## 用法
