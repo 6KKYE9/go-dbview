@@ -1,6 +1,6 @@
 # go-dbview
 
-网络相关的零碎活儿，一个二进制全包了。
+想翻翻本地 SQLite 里存了啥，装个数据库客户端动辄几百兆，不如浏览器开个网页看。
 
 SQLite 浏览器，纯 Go（用 `modernc.org/sqlite`，不需要 cgo，Windows 上开箱即用）。
 
