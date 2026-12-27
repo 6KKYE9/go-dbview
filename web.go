@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"html"
 	"net/http"
+	"time"
 )
 
 func startWeb(db *sql.DB, addr string) {
@@ -65,5 +66,6 @@ func startWeb(db *sql.DB, addr string) {
 	})
 
 	fmt.Printf("Web 界面在 %s\n", addr)
-	http.ListenAndServe(addr, mux)
+	srv := &http.Server{Addr: addr, Handler: mux, ReadHeaderTimeout: 10 * time.Second}
+	srv.ListenAndServe()
 }
